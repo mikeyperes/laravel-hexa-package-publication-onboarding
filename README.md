@@ -14,7 +14,7 @@ details, Publish models/controllers or WordPress plugin code.
   remote source-image rendering and Force Sync.
 - `hws-wp-toolkit` owns installation resolution, protected login and plugin
   installation/activation.
-- `laravel-hexa-app-publish` binds this package's ports to the live systems and
+- The Publish application binds this package's ports to the live systems and
   persists operation records.
 
 The package never accepts passwords, usernames, cookies, tokens, OTP values or

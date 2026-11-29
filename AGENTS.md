@@ -8,4 +8,4 @@
 - Echo RSS and FIFU are forbidden dependencies.
 - Preserve plan fingerprints, operation receipts, idempotency and rollback
   behavior through every refactor.
-- App-specific adapters and UI belong in `laravel-hexa-app-publish`.
+- App-specific adapters and UI belong in the Publish application.
