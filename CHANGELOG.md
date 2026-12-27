@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-12-26 EST)
+
+- Load the package's own test helpers when a host application runs its tests.
+
 ## 0.1.2 (2026-11-28 EST)
 
 - Describe the application's role in providing the onboarding adapters.
