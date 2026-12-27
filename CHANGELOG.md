@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (2026-12-26 EST)
+
+- Add a test that the package starts in the application, and the ownership file.
+
 ## 0.1.3 (2026-12-26 EST)
 
 - Load the package's own test helpers when a host application runs its tests.
