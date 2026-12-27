@@ -8,7 +8,7 @@ Runs the steps that connect one new publication to press release distribution: l
 - Package slug: `publication-onboarding`
 - Composer name: `hexawebsystems/laravel-hexa-package-publication-onboarding`
 - PHP namespace: `hexa_package_publication_onboarding`
-- Version: `0.1.4`
+- Version: `0.2.1`
 - Installed on: Publish
 
 ## Required packages and tools
@@ -58,7 +58,7 @@ What the destination side must return from `verify()`:
 
 All in `config/publication-onboarding.php`. The host can publish its own copy with the tag `publication-onboarding-config`.
 
-- `source_origin`: the only source site a request may name. Default `https://hexaprwire.com`.
+- `source_origin`: the only source site a request may name. Default `https://hexaprwire.com`, also when it is empty. The application reads it with `SourceOrigin::configured()`.
 - `distributor_plugin`: the plugin a request must name for the destination. Default `hexa-pr-wire-distributor/hexa-pr-wire-distributor.php`.
 - `press_release_contract_version`: the press release format version a request must name. Default `1.0`.
 - `allowed_branding_roles`: kinds of image accepted. Default `logo` and `icon`.

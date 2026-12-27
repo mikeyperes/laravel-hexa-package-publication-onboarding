@@ -16,6 +16,7 @@ use hexa_package_publication_onboarding\Exceptions\OnboardingConflictException;
 use hexa_package_publication_onboarding\Exceptions\OnboardingExecutionException;
 use hexa_package_publication_onboarding\Support\SafeUrl;
 use hexa_package_publication_onboarding\Support\SecretGuard;
+use hexa_package_publication_onboarding\Support\SourceOrigin;
 use InvalidArgumentException;
 use Throwable;
 
@@ -270,7 +271,7 @@ final class PublicationOnboardingService
 
     private function assertPolicy(OnboardingRequest $request): void
     {
-        $sourceOrigin = (string) ($this->policy['source_origin'] ?? 'https://hexaprwire.com');
+        $sourceOrigin = SourceOrigin::fromPolicy($this->policy);
         if (! hash_equals(SafeUrl::origin($sourceOrigin), $request->sourceOrigin)) {
             throw new InvalidArgumentException('The request source origin does not match package policy.');
         }

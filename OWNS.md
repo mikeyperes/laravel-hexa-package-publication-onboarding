@@ -12,3 +12,4 @@ The steps that connect a new publication: plan, apply, verify, reconcile and rol
 - Call `hexa_package_publication_onboarding\Contracts\SourcePublicationPort`: what the application supplies for the publishing side.
 - Call `hexa_package_publication_onboarding\Contracts\DestinationPublicationPort`: what the application supplies for the receiving side.
 - Call `hexa_package_publication_onboarding\Contracts\OnboardingOperationStore`: what the application supplies to keep the operations.
+- Call `hexa_package_publication_onboarding\Support\SourceOrigin::configured`: the one source site an onboarding may come from.

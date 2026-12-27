@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 - 2026-12-27
+- Note: The tag `v0.2.0` was pushed by mistake and holds the code of 0.1.4.
+- Added: `SourceOrigin::configured()` names the source site for the application. An empty setting counts as none, here and in the check of a request.
+
 ## 0.1.4 - 2026-12-26
 - Added: A test that the package starts in the application, and the ownership file.
 
